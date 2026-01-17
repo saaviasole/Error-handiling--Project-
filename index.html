@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img control src="./error image.webp" height="200px" />
+
+    <u><b><h1>Error hadiling in JS</h1></b></u>
+    <h2><p>We will see how to catch error in Js</p></h2>
+    
+    <em><h3><p id="error_message"></p></h3></em>
+
+    <h2><em> Symptoms to detect errors in your system / software </em></h2>
+
+    <h3><ul>
+        <li>System Slow or Freezing – Software becomes slow, hangs, or stops responding.</li>
+        <li>Frequent Error Messagges – Unexpected warnings, pop-ups, or crash reports appear.</li>
+        <li>Incorrect Output – Program gives wrong results or does not work properly.</li>
+        <li>Data Problem – Files do not save, get lost, or become corrupted.</li>
+        <li>High Resource Usage – Excessive use of CPU, RAM, or disk.</li>
+        <li>Login or Access Issues – Valid users cannot log in or access features.</li>
+    </ul></h3>
+
+    <h2><em>Tips to prevent errors in your system / software </em></h2>
+
+    <h3><ul>
+        <li>Update Software Regularly – Install updates and patches on time.</li>
+        <li>Use Antivirus Protection – Keep antivirus software active and updated.</li>
+        <li>Avoid Untrusted Downloads – Install software only from trusted sources.</li>
+        <li>Backup Data Frequently – Take regular backups to prevent data loss.</li>
+        <li>Maintain System Resources – Keep enough storage and close unused programs.</li>
+        <li>Restart and Scan System – Restart regularly and scan for errors.</li>
+    </ul></h3>
+
+    <script>
+        try {
+            addalert("Welcome home");
+        }
+        catch (err) {
+            document.getElementById("error_message").innerHTML =
+                err.messge;
+        }
+    </script>
+</body>
+</html>
